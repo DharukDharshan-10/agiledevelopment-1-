@@ -4,3 +4,4 @@ if text == text[::-1]:
 else :
   print("Not palindrome)
   print("successful")
+  print("seccessfully verified")
